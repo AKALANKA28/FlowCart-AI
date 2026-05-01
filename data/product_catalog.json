@@ -1,0 +1,11 @@
+[
+  {"product_id": "P100", "name": "Eco Water Bottle", "category": "Lifestyle", "stock_on_hand": 11, "reorder_level": 15, "supplier_lead_days": 4},
+  {"product_id": "P101", "name": "Noise-Cancel Headphones", "category": "Electronics", "stock_on_hand": 7, "reorder_level": 8, "supplier_lead_days": 10},
+  {"product_id": "P102", "name": "Organic Snack Pack", "category": "Grocery", "stock_on_hand": 42, "reorder_level": 30, "supplier_lead_days": 3},
+  {"product_id": "P103", "name": "Yoga Mat", "category": "Fitness", "stock_on_hand": 20, "reorder_level": 10, "supplier_lead_days": 5},
+  {"product_id": "P104", "name": "Smart Desk Lamp", "category": "Electronics", "stock_on_hand": 3, "reorder_level": 6, "supplier_lead_days": 12},
+  {"product_id": "P105", "name": "Travel Backpack", "category": "Travel", "stock_on_hand": 18, "reorder_level": 9, "supplier_lead_days": 7},
+  {"product_id": "P106", "name": "Bamboo Notebook", "category": "Stationery", "stock_on_hand": 24, "reorder_level": 12, "supplier_lead_days": 2},
+  {"product_id": "P107", "name": "Air Purifier", "category": "Home", "stock_on_hand": 2, "reorder_level": 4, "supplier_lead_days": 14},
+  {"product_id": "P108", "name": "Cotton Tote Bag", "category": "Lifestyle", "stock_on_hand": 9, "reorder_level": 25, "supplier_lead_days": 4}
+]

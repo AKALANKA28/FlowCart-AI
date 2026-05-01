@@ -1,0 +1,40 @@
+[
+  {
+    "mode": "offline",
+    "checks": [
+      {
+        "passed": true,
+        "message": "Student 1 input validation passed"
+      },
+      {
+        "passed": true,
+        "message": "Student 1 sees all sample order rows"
+      },
+      {
+        "passed": true,
+        "message": "Student 2 KPI revenue is positive"
+      },
+      {
+        "passed": true,
+        "message": "Student 2 returns exactly five top products"
+      },
+      {
+        "passed": true,
+        "message": "Student 3 risk register is not empty"
+      },
+      {
+        "passed": true,
+        "message": "Student 3 risk severities are valid labels"
+      },
+      {
+        "passed": true,
+        "message": "Student 4 report contains risk register"
+      },
+      {
+        "passed": true,
+        "message": "Student 4 report includes grounded product names"
+      }
+    ],
+    "passed": true
+  }
+]
